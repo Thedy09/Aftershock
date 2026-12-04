@@ -1,0 +1,19 @@
+[toolchain]
+anchor_version = "0.32.3"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+aftershock = "G9RanjtCjaC52CJkNqcgfZnQLQf2UJtcvLTwVcG8j7nU"
+
+[programs.localnet]
+aftershock = "G9RanjtCjaC52CJkNqcgfZnQLQf2UJtcvLTwVcG8j7nU"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "echo 'run backend tests: cd backend && pytest'"

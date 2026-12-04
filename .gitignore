@@ -1,0 +1,29 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.keypair.json
+*-keypair.json
+id.json
+wallet/
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# data (re-downloadable)
+data/cache/
+data/ohlcv/
+data/live.json
+data/*.tmp
+data/*.log
+# rust / anchor
+target/
+.anchor/
+test-ledger/
+# web
+web/node_modules/
+web/.next/
+web/out/
+web/next-env.d.ts
+web/tsconfig.tsbuildinfo
